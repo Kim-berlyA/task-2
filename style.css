@@ -5,21 +5,58 @@ body {
   padding: 0;
   margin: 0;
 }
+nav {
+  box-sizing: border-box;
+  position: fixed;
+  justify-content: space-between;
+  padding: 0 20px;
+  align-items: center;
+  top: 0;
+  width: 100%;
+  height: 40px;
+  display: none;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.nav-logo {
+  width: 30px;
+  height: auto;
+}
+.sign-in, .register {
+  border: none;
+  padding: 10px;
+}
+.sign-in {
+  background-color: transparent;
+}
+.register {
+  background-color: #699e32;
+  border-radius: 6px;
+  color: white;
+}
 .sidebar {
+  position: fixed;
+  left: 0;
+  top: 0;
+  z-index: 10;
   background: #d8d7d7;
   width: 40%;
+  max-width: 300px;
   height: 100%;
-  border-radius:0 8px 8px 0;
+  border-radius: 0 8px 8px 0;
   padding: 10px;
-  position: relative;
+  transition: margin-left .3s ease-in;
+  margin-left: -50%;
+  box-shadow: 0 0 5px 1px rgba(0, 0, 0, 0.377)
 }
 .hide {
   margin-left: -50%;
-  transition: all ease-in .3s;
 }
 .show {
   margin-left: 0;
-  transition: all ease-in .3s;
 }
 .logo {
   width: 40px;
@@ -46,7 +83,23 @@ a:hover {
   gap: 5px;
   margin-bottom: 20px;
 }
-
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 5px 20px;
+  position: sticky;
+  top: 0;
+  background-color: white;
+}
+.header-brand {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.menu-container {
+  width: 70px;
+}
 .close {
   width: 15px;
   position: absolute;
@@ -55,8 +108,100 @@ a:hover {
 }
 .menu {
   width: 15px;
+  height: 15px;
+}
+header{
+  display: grid;
+  grid-template-columns: 1fr;
+  padding: 20px;
+}
+.hero-left {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  height: 70%;
+  margin-top: 70px;
+}
+.hero-right {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+}
+h1 {
+  font-size: 50px;
+  margin: 0;
+}
+.description {
+  font-size: 14px;
+  margin-top: 20px;
+  margin-bottom: 30px;
+  color: rgb(59, 59, 59);
+}
+.farm {
+  width: 60%;
+  max-width: 400px;
   position: absolute;
+}
+.farm-container {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+.farm-1 {
+  top: 100px;
+  right: 20px;
+}
+.farm-2 {
+  left: 0;
   top: 20px;
-  left: 20px;
-  z-index: 100;
+}
+.farm-3 {
+  top: -80px;
+  right: 30px;
+}
+.hero-buttons > button {
+  padding: 10px 15px;
+  border: 0;
+  font-size: 14px;
+  font-family: 'Inter';
+}
+.cta {
+  background-color: #699e32;
+  border-radius: 8px;
+  color: white;
+  margin-right: 5px;
+}
+.secondary-button {
+  border-radius: 8px;
+}
+
+@media only screen and (min-width: 768px) {
+  nav {
+    display: flex;
+  }
+  .header{
+    display: none;
+  }
+  .sidebar {
+    display: none;
+  }
+  .close,
+  .menu {
+    display: none;
+  }
+  header{
+    grid-template-columns: 1fr 1fr;
+    height: 70vh;
+    padding-top: 200px;
+  }
+  .farm-container {
+    margin-top: -200px;
+  }
+  .hero-left {
+    margin-top: -60px;
+  }
 }

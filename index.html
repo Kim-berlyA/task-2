@@ -8,9 +8,28 @@
   <style>
     @import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
   </style>
-  <title>Sidebar</title>
+  <title>Arugula</title>
 </head>
 <body>
+  <nav>
+    <div class='brand'>
+      <img src="arugula.png" alt="logo" class='nav-logo'>
+      <span>arugula</span>
+    </div>
+
+    <div class='nav-links'>
+      <a href="#">Home</a>
+      <a href="#">Inbox</a>
+      <a href="#">Schedule</a>
+      <a href="#">History</a><a href="#">About</a>
+      <a href="#">Contact us</a>
+    </div>
+
+    <div class='nav-buttons'>
+      <button class='sign-in'>Sign in</button>
+      <button class='register'>Register</button>
+    </div>
+  </nav>
   <div class='sidebar hide' id='sidebar'>
     <img src="arugula.png" alt="logo" class='logo'>
     <img src="close.png" alt="close button" id='close' class='close'>
@@ -30,7 +49,37 @@
       <a href="#"></a>
     </div>
   </div>
-  <img src="menu.png" alt="menu button" id='menu' class='menu'>
+  <div class='header'>
+    <div class='menu-container'>
+      <img src="menu.png" alt="menu button" id='menu' class='menu'>
+    </div>
+    <div class='header-brand'>
+      <img src="arugula.png" alt="logo" class='nav-logo'>
+      <span>arugula</span>
+    </div>
+    <div class='header-buttons'>
+      <button class='sign-in'>Sign in</button>
+      <button class='register'>Register</button>
+    </div>
+  </div>
+
+  <header>
+    <div class='hero-left'>
+      <h1>Sustaining the Land, Nourishing the Future</h1>
+      <p class='description'>A family-run farm producing fresh, responsibly grown crops—harvested with care and delivered at peak quality.</p>
+      <div class='hero-buttons'>
+        <button class='cta'>Shop Fresh Produce</button>
+        <button class='secondary-button'>Learn About Our Farm</button>
+      </div>
+    </div>
+    <div class='hero-right'>
+      <div class='farm-container'>
+        <img src="farm.jpg" alt="farm" class='farm farm-1'>
+        <img src="farm-2.jpg" alt="farm" class='farm farm-2'>
+        <img src="farm-3.jpg" alt="farm" class='farm farm-3'>
+      </div>
+    </div>
+  </header>
 
   <script src='script.js'></script>
 </body>

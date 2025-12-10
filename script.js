@@ -5,8 +5,6 @@ const sidebar = document.getElementById('sidebar');
 function openSideBar() {
   menu.addEventListener('click', () => {
     sidebar.classList.remove('hide');
-    menu.classList.add('hide');
-    menu.classList.remove('show');
     sidebar.classList.add('show');
   })
 }
